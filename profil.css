@@ -69,7 +69,7 @@ nav a.active{
     padding-left: 20px;
 }
 
-body.sombre.titre-page{
+body.sombre .titre-page{
     color: white !important;
 }
 
@@ -184,8 +184,9 @@ body.sombre.a{
     gap: 20px;
 }
 
-body.sombre.carte{
+body.sombre .carte{
     background-color: #1b2337;
+    color: white;
 }
 
 .carte:hover{
