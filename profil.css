@@ -70,7 +70,7 @@ nav a.active{
 }
 
 body.sombre.titre-page{
-    color: white;
+    color: white !important;
 }
 
 .profil-card{
